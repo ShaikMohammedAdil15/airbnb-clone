@@ -1,0 +1,237 @@
+.container {
+  padding: 32px 0;
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.propertyInfo {
+  flex: 1;
+}
+
+.propertyType {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.capacity {
+  font-size: 16px;
+  color: var(--color-text-primary);
+  margin-bottom: 0;
+}
+
+.capacityDot {
+  margin: 0 4px;
+  color: var(--color-text-secondary);
+}
+
+/* Guest Favorite Badge */
+.guestFavoriteBadge {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 12px 20px;
+  min-width: 240px;
+  margin-left: 24px;
+  flex-shrink: 0;
+}
+
+.badgeLabel {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  max-width: 90px;
+}
+
+.badgeRating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.badgeRatingNumber {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.badgeStars {
+  display: flex;
+  gap: 1px;
+}
+
+.badgeDivider {
+  width: 1px;
+  height: 40px;
+  background: var(--color-border);
+}
+
+.badgeReviews {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.badgeReviewCount {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.badgeReviewLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+}
+
+/* Host Row */
+.hostRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hostAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--color-surface-muted);
+}
+
+.hostInfo {
+  flex: 1;
+}
+
+.hostName {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.hostMeta {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
+
+/* Highlights */
+.highlights {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.highlightItem {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+}
+
+.highlightIcon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--color-text-primary);
+}
+
+.highlightContent {
+  flex: 1;
+}
+
+.highlightTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.highlightDesc {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+}
+
+/* Description */
+.description {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.descriptionText {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+  white-space: pre-line;
+}
+
+.showMoreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: var(--color-text-primary);
+}
+
+.showMoreBtn:hover {
+  color: var(--color-text-secondary);
+}
+
+.descriptionCollapsed {
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Sleeping Arrangements */
+.sleeping {
+  padding: 32px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sleepingTitle {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.sleepingGrid {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+}
+
+.sleepingCard {
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 24px;
+  min-width: 200px;
+}
+
+.sleepingCardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.sleepingCardBeds {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+}
